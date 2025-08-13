@@ -1,0 +1,8 @@
+Total unique claims processed: 120
+Approved: 90
+Escalated: 10
+Rejected: 10
+Permanent Failures: 10
+Total amount paid: 9784634
+Average attempts per claim: 0.78
+Total wall-clock time (ms): 76595
